@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+!requirements.txt
+!README.md
+!catalog.txt
+!.env.example
+*.zip
+*.rar
